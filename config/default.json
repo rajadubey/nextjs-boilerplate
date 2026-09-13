@@ -1,0 +1,17 @@
+{
+  "__IMPORTANT": "ALWAYS DIVIDE CLIENT AND SERVER VARIABLES",
+  "env": "development",
+  "host": {
+    "url": "http://localhost:4500"
+  },
+  "client": {
+    "api_url": {
+      "base": "http://localhost:8080",
+      "file_server": "http://localhost:8181"
+    },
+    "google_client_id": "xyz.apps.googleusercontent.com"
+  },
+  "api_url": {
+    "base": "http://localhost:8080"
+  }
+}

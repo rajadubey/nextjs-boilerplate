@@ -1,0 +1,11 @@
+{
+  "client": {
+    "api_url": {
+      "base": "BASE_API_URL",
+      "file_server": "FILE_SERVER_API_UR"
+    }
+  },
+  "host": {
+    "url": "HOST_URL"
+  }
+}

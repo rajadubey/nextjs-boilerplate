@@ -1,0 +1,17 @@
+{
+  "__IMPORTANT": "ALWAYS DIVIDE CLIENT AND SERVER VARIABLES",
+  "env": "test",
+  "host": {
+    "url": "https://preview1.example.com"
+  },
+  "client": {
+    "api_url": {
+      "base": "https://preview1-api.example.com",
+      "file_server": "https://preview1-fs-api.example.com"
+    },
+    "google_client_id": "xyz.apps.googleusercontent.com"
+  },
+  "api_url": {
+    "base": "https://preview1-api.example.com"
+  }
+}

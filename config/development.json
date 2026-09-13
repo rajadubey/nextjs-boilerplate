@@ -1,0 +1,4 @@
+{
+  "__IMPORTANT": "ALWAYS DIVIDE CLIENT AND SERVER VARIABLES",
+  "env": "development"
+}
